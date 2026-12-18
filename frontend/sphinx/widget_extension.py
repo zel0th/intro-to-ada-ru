@@ -119,7 +119,15 @@ class WidgetCodeDirective(Directive):
 
             static_nodes.append(container_node)
 
+        russian = self.state.document.settings.env.config.language == 'ru'
+
         def get_info_preamble(info_type : str) -> str:
+            if russian and node_format == 'latex':
+                labels = {'_metadata': 'Данные примера', 'build': 'Вывод при сборке',
+                          'run': 'Результат выполнения', 'compile': 'Вывод компилятора',
+                          'prove': 'Результаты доказательства'}
+                return r'\textbf{' + labels[info_type] + '}' if info_type in labels else ''
+
             known_info_type : Dict[str, str]
 
             if node_format == 'latex':
@@ -161,7 +169,7 @@ class WidgetCodeDirective(Directive):
 
             output_info = block_info[info_type]
             if info_type == "_metadata":
-                output_info = ("Project: " +
+                output_info = (("Проект: " if russian else "Project: ") +
                     block_info[info_type]['project'])
                 output_info += '\n'
                 output_info += ("MD5: " +

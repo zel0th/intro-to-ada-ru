@@ -1,3 +1,34 @@
+# Введение в язык программирования Ada
+
+Русская редакция «Introduction to Ada» от 18 декабря 2026 года. Учебник Рафаэля Амьяра и Густаво А. Хоффмана для тех, кто уже знаком с основами программирования. В книге рассматривается Ada 2012.
+
+**[Скачать книгу в PDF](https://github.com/zel0th/intro-to-ada-ru/raw/main/intro-to-ada-ru-2026.pdf)** · [Примеры программ](https://github.com/zel0th/intro-to-ada-ru/raw/main/intro-to-ada-ru-examples.zip) · [Текст по главам](content/courses/intro-to-ada-ru/chapters) · [Что изменилось с 2022 года](intro-to-ada-ru-2026.md)
+
+В основе издания лежат [курс AdaCore](https://github.com/AdaCore/learn/tree/ee32ee5e82eb274521b72d78607b2473a075d802/content/courses/intro-to-ada) и [перевод Максима Резника](https://github.com/reznikmm/learn/tree/58b5e37d129db2d1234f6cda280ca85fac9733db/content/courses/intro-to-ada-ru). Рецензент оригинала — Ричард Кеннер. Перевод дополнен по исходникам декабря 2026 года, исправлена разметка, переведены поясняющие комментарии. Книга и перевод доступны на условиях [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ru).
+
+## Как найти пример
+
+В архиве откройте каталог `projects`. Точки в имени проекта разделяют имена вложенных каталогов. Последний каталог назван по контрольной сумме MD5 под листингом. Если в нём есть файл `main.gpr`, откройте его в GNAT Studio. Для некоторых примеров в книге разбирается ожидаемая ошибка компиляции.
+
+## Как собрать русское издание
+
+Проверено с Python 3.14, Sphinx 9.2.0, GNAT FSF 15.3 и TeX Live 2026. В PATH должны быть доступны `gnatchop` с компилятором GNAT, `xelatex` и `latexmk`. Для TeX нужны пакеты Sphinx, XeTeX, polyglossia, русские переносы, fncychap, pdfpages, pdflscape, pmboxdraw, unicode-math, ellipse, fontawesome7, а также шрифты DejaVu Sans и DejaVu Sans Mono. В Linux подойдут пакеты TeX Live из списка [зависимостей AdaCore](.github/workflows/sphinx-books-tests.js.yml) с добавлением `texlive-lang-cyrillic`.
+
+Выполните из корня репозитория в отдельном виртуальном окружении Python.
+
+```sh
+python3 -m venv .venv
+. .venv/bin/activate
+python -m pip install -r frontend/requirements.txt -e frontend/python/rst_code_example_pipeline
+python build-ru.py
+```
+
+Скрипт создаёт `intro-to-ada-ru-2026.pdf` и `intro-to-ada-ru-examples.zip` в корне репозитория. Он проверяет соответствие контрольных сумм, извлекает примеры и использует сохранённые сообщения компилятора и вывод программ из [печатной версии AdaCore](https://learn.adacore.com/pdf_books/courses/intro-to-ada.pdf). Примеры при сборке книги не запускаются. После изменения кода или комментариев следует сверить новые идентификаторы с `content/courses/intro-to-ada-ru/example-output.json`. Параметр `--examples-only` ограничивает сборку архивом примеров.
+
+Ниже сохранена исходная документация AdaCore по сборке всего сайта.
+
+---
+
 # learn.adacore.com
 
 Sources for AdaCore's learn.adacore.com website
