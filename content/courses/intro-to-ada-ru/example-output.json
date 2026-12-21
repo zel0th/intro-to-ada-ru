@@ -44,9 +44,6 @@
   "Courses.Intro_To_Ada.Arrays.Range_Example/74c32ef1b89c04032142501547b1c3f6": {
     "run": " 2 3 5 7 11"
   },
-  "Courses.Intro_To_Ada.Arrays.Record_Component_Renaming/64f14bd0a7e390e4162ef86b64196cb6": {
-    "run": "Month: JANUARY, Year: 2000\nIncreasing month...\nMonth: FEBRUARY, Year: 2000"
-  },
   "Courses.Intro_To_Ada.Arrays.Reverse_Colors/c103a61afc8f3e1c9f8d6c49a69231db": {
     "run": "My_Color: BLACK\nMy_Color: RED\nMy_Color: GREEN\nMy_Color: BLUE\nMy_Color: WHITE\n\nReversing My_Color...\nMy_Color: WHITE\nMy_Color: BLUE\nMy_Color: GREEN\nMy_Color: RED\nMy_Color: BLACK"
   },
@@ -339,156 +336,159 @@
     "run": "Presenting information:\nPriv_Rec.Number:  42"
   },
   "Courses.Intro_To_Ada.Privacy.Stacks/a35ebc1ab7f1ded6f99cbe53d02b1aee": {},
+  "Courses.Intro_To_Ada.Records.Record_Component_Renaming/64f14bd0a7e390e4162ef86b64196cb6": {
+    "run": "Month: JANUARY, Year: 2000\nIncreasing month...\nMonth: FEBRUARY, Year: 2000"
+  },
   "Courses.Intro_To_Ada.Records.Record_Selection/56bc84589b0dff62de1b43f40461d6d9": {
     "run": "Day: 1, Month: JANUARY, Year: 2000\nChanging year...\nDay: 1, Month: JANUARY, Year: 2001"
   },
-  "Courses.Intro_To_Ada.Standard_Library.Display_Benchmarking/4e62b6b7473263766fd0aa15cba1cb62": {
-    "run": "Elapsed time:  5.000795106 seconds"
-  },
-  "Courses.Intro_To_Ada.Standard_Library.Display_Benchmarking_CPU_Time/f740bdc2886909b14e684cb98adc00c4": {
-    "run": "CPU time:  0.000164999 seconds"
-  },
-  "Courses.Intro_To_Ada.Standard_Library.Display_Benchmarking_Math/afe8707d9f68522e93589643f07af80f": {
-    "run": "Elapsed time:  1.044211895 seconds\nCPU time:  1.037603410 seconds"
-  },
-  "Courses.Intro_To_Ada.Standard_Library.Display_Current_Time/0cf1a9f4f7c8261280e250cd8d6e44c5": {
-    "run": "Current time: 2026-11-28 18:04:19"
-  },
-  "Courses.Intro_To_Ada.Standard_Library.Display_Current_Year/46abfe0bdcddb2edb013b0f4e01eea7a": {
-    "run": "Current year  is:  2026\nCurrent month is:  11\nCurrent day   is:  28"
-  },
-  "Courses.Intro_To_Ada.Standard_Library.Display_Delay_Next/020ca10d93b31ac4eef23ddca533edca": {
-    "run": "Let's wait  5.000000000 seconds...\nEnough waiting!"
-  },
-  "Courses.Intro_To_Ada.Standard_Library.Display_Delay_Next_Real_Time/2a798159bdadb570f3c87a69ae64fb18": {
-    "run": "Let's wait  5.000000000 seconds...\nEnough waiting!"
-  },
-  "Courses.Intro_To_Ada.Standard_Library.Display_Delay_Next_Specific_Time/a8e365dd0b6f8319cf2460d3c81a2f65": {
-    "run": "Let's wait until...\n2018-05-01 15:00:00.00\nEnough waiting!"
-  },
-  "Courses.Intro_To_Ada.Standard_Library.Display_Delay_Next_Specific_Time/fc7e4aac362e2bc995ab716693a8b106": {
-    "run": "Let's wait until...\n2018-05-01 15:00:00.00\nEnough waiting!"
-  },
-  "Courses.Intro_To_Ada.Standard_Library.Show_Adapted_Strings/dc80db40cbb85b2e95b5d9a6bb2cf8ca": {
-    "run": "Original:  'Hello World'\nInsert:    'Hello Beautiful World'\nOverwrite: 'Hello Beautiful'\nDelete:    'Hello'\nInsert    (in-place): 'Hello Beaut'\nOverwrite (in-place): 'Hello Beaut'\nDelete    (in-place): 'Hello      '"
-  },
-  "Courses.Intro_To_Ada.Standard_Library.Show_Bounded_String/26c8d0337a41ee310e00a199dc43f42c": {
-    "run": "String: Hello\nString Length:  5\nMax.   Length:  15\nString: Hello World\nString Length:  11\nMax.   Length:  15\nString: Something longe\nString Length:  15\nMax.   Length:  15"
-  },
-  "Courses.Intro_To_Ada.Standard_Library.Show_Bounded_String_Op/faf8a2247f5295c35dc646faf6d7f659": {
-    "run": "String: Hello World\nString: Hello World Hello!"
-  },
-  "Courses.Intro_To_Ada.Standard_Library.Show_Char_Array/305b9e43784b4b5df9506e667dac5800": {
-    "run": "String: Hello\nString Length:  15"
-  },
-  "Courses.Intro_To_Ada.Standard_Library.Show_Dir_Float_IO/d8b59ed723b131ba0c083a7b0ec6fdee": {
-    "run": " 1.50000E+00\n 2.40000E+00\n 6.70000E+00"
-  },
-  "Courses.Intro_To_Ada.Standard_Library.Show_Dir_Float_In_Out_File/632a3a852f7d68721f8ac19c5deda817": {
-    "run": " 1.50000E+00\n 2.40000E+00\n 7.70000E+00"
-  },
-  "Courses.Intro_To_Ada.Standard_Library.Show_Discrete_Random_Num/a98c57c7fc544c7c3977d48bb319ef9c": {
-    "run": "Some random numbers between  1 and  10:\n 6\n 8\n 2\n 9\n 8\n 5\n 10\n 7\n 6\n 1\n 8\n 1\n 2\n 4\n 9"
-  },
-  "Courses.Intro_To_Ada.Standard_Library.Show_Elem_Math/745fbe7fed88b091b0c61d6426762ff6": {
-    "run": "( 2.00000E+00,-1.00000E+00) * ( 3.00000E+00, 4.00000E+00) is ( 1.00000E+01, 5.00000E+00)\n\nPolar form:     3.00000E+00 * e**(i *  1.57080E+00)\nModulus     of (-1.31134E-07, 3.00000E+00) is  3.00000E+00\nArgument    of (-1.31134E-07, 3.00000E+00) is  1.57080E+00\n\nSqrt        of (-1.31134E-07, 3.00000E+00) is ( 1.22474E+00, 1.22474E+00)"
-  },
-  "Courses.Intro_To_Ada.Standard_Library.Show_Elem_Math/91f6b593c39d94ef14232908d72db0f1": {
-    "run": "Square root of  2.00000E+00 is  1.41421E+00\nNatural log of  2.71828E+00 is  1.00000E+00\nLog_10      of  1.00000E+06 is  6.00000E+00\nLog_2       of  2.56000E+02 is  8.00000E+00\nCos         of  3.14159E+00 is -1.00000E+00\nArccos      of -1.00000E+00 is  3.14159E+00"
-  },
-  "Courses.Intro_To_Ada.Standard_Library.Show_Find_Substring/795fb70dad882dafc818a684de730b71": {
-    "run": "String: Hello World World World\nCount for 'World':  3\nFound instance of 'World' at position:  7\nFound instance of 'World' at position:  13\nFound instance of 'World' at position:  19"
-  },
-  "Courses.Intro_To_Ada.Standard_Library.Show_Find_Vector_Element/cad805c6ed7ab55ebd5f88a866b01c8a": {
+  "Courses.Intro_To_Ada.Standard_Library.Containers.Show_Find_Vector_Element/cad805c6ed7ab55ebd5f88a866b01c8a": {
     "run": "Index of element with value 10 is  1\nIndex of element with value 13 is  3"
   },
-  "Courses.Intro_To_Ada.Standard_Library.Show_Find_Words/1f7e273c237a4aefa43953e59e82c719": {
-    "run": "String: Hello World World World\nString length:  23\nFound word instance at position  1: 'Hello'\nFound word instance at position  7: 'World'\nFound word instance at position  13: 'World'\nFound word instance at position  19: 'World'"
-  },
-  "Courses.Intro_To_Ada.Standard_Library.Show_Float_Random_Num/6d68fe3c7103bc0e7202974308634747": {
-    "run": "Some random numbers between  0.00000E+00 and  1.00000E+00:\n 5.61200E-01\n 4.44360E-01\n 5.66069E-01\n 7.18487E-01\n 5.94263E-01\n 8.08313E-01\n 7.87021E-01\n 8.13419E-02\n 2.94731E-01\n 3.37137E-01\n 6.92282E-01\n 5.48090E-01\n 9.58754E-01\n 3.25707E-01\n 2.18747E-01"
-  },
-  "Courses.Intro_To_Ada.Standard_Library.Show_Float_Stream/ca8b0f82ead4a49c66d9c67cd77e3cb0": {
-    "run": " 1.50000E+00\n 2.40000E+00\n 6.70000E+00"
-  },
-  "Courses.Intro_To_Ada.Standard_Library.Show_Hashed_Map/19c63a2202661f845ec689250894b912": {
+  "Courses.Intro_To_Ada.Standard_Library.Containers.Show_Hashed_Map/19c63a2202661f845ec689250894b912": {
     "run": "Alice's age is  24\n\nName & Age:\nJohn:  40\nBob:  28\nAlice:  25"
   },
-  "Courses.Intro_To_Ada.Standard_Library.Show_Matrix/c30122ce843bace3c70ea2e13700dfb2": {
-    "run": "V1\n    ( 1.00000E+00  3.00000E+00 )\nV2\n    ( 7.50000E+01  1.10000E+01 )\nV1 * V2 =\n     1.08000E+02\nV1 * V2 =\n    ( 7.50000E+01  1.10000E+01 )\n    ( 2.25000E+02  3.30000E+01 )\n\nM1\n    ( 1.00000E+00  5.00000E+00  1.00000E+00 )\n    ( 2.00000E+00  2.00000E+00  1.00000E+00 )\nM2\n    ( 3.10000E+01  1.10000E+01  1.00000E+01 )\n    ( 3.40000E+01  1.60000E+01  1.10000E+01 )\n    ( 3.20000E+01  1.20000E+01  1.00000E+01 )\n    ( 3.10000E+01  1.30000E+01  1.00000E+01 )\nM2 * Transpose(M1) =\n    ( 9.60000E+01  9.40000E+01 )\n    ( 1.25000E+02  1.11000E+02 )\n    ( 1.02000E+02  9.80000E+01 )\n    ( 1.06000E+02  9.80000E+01 )\n\nM3\n    ( 1.00000E+00  2.00000E+00 )\n    ( 2.00000E+00  3.00000E+00 )\nInverse (M3) =\n    (-3.00000E+00  2.00000E+00 )\n    ( 2.00000E+00 -1.00000E+00 )\nabs Inverse (M3) =\n    ( 3.00000E+00  2.00000E+00 )\n    ( 2.00000E+00  1.00000E+00 )\nDeterminant (M3) =\n    -1.00000E+00\nSolve (M3, V1) =\n    ( 3.00000E+00 -1.00000E+00 )\nEigenvalues (M3) =\n    ( 4.23607E+00 -2.36068E-01 )"
-  },
-  "Courses.Intro_To_Ada.Standard_Library.Show_Ordered_Map/5fecbde5e676d1d5fad93dbd37e6f527": {
+  "Courses.Intro_To_Ada.Standard_Library.Containers.Show_Ordered_Map/5fecbde5e676d1d5fad93dbd37e6f527": {
     "run": "Alice's age is  24\n\nName & Age:\nAlice:  25\nBob:  28\nJohn:  40"
   },
-  "Courses.Intro_To_Ada.Standard_Library.Show_Remove_Vector_Element/50bd7c46db6c2ab761428f13a63e84f3": {},
-  "Courses.Intro_To_Ada.Standard_Library.Show_Remove_Vector_Elements/c3def65834344ec65b48d971e45ff01c": {
+  "Courses.Intro_To_Ada.Standard_Library.Containers.Show_Remove_Vector_Element/50bd7c46db6c2ab761428f13a63e84f3": {},
+  "Courses.Intro_To_Ada.Standard_Library.Containers.Show_Remove_Vector_Elements/c3def65834344ec65b48d971e45ff01c": {
     "run": "Vector has  7 elements\nVector elements are:\n-  20\n-  10\n-  0\n-  13\n-  10\n-  14\n-  13\n\nRemoving all elements with value of  10...\n\nRemoving all elements with value of  13...\n\nVector has  3 elements\nVector elements are:\n-  20\n-  0\n-  14"
   },
-  "Courses.Intro_To_Ada.Standard_Library.Show_Seq_Float_IO/26cdbb4db52c1ade00678e5af0adfc65": {
-    "run": " 1.50000E+00\n 2.40000E+00\n 6.70000E+00"
-  },
-  "Courses.Intro_To_Ada.Standard_Library.Show_Seq_Rec_IO/b73843a723265d86b81efa29ab3859e3": {
-    "run": "(ok,      1.50000E+00)\n(not ok,  -----------)\n(ok,      6.70000E+00)"
-  },
-  "Courses.Intro_To_Ada.Standard_Library.Show_Set_Element_Ops/0b760e8b7b75e56e239ebd559105a420": {
+  "Courses.Intro_To_Ada.Standard_Library.Containers.Show_Set_Element_Ops/0b760e8b7b75e56e239ebd559105a420": {
     "run": "Found element 20 in set\nFound element 0 in set\n\nSet has  3 elements\nElements:\n-  0\n-  10\n-  20"
   },
-  "Courses.Intro_To_Ada.Standard_Library.Show_Set_Init/7664cae8dfb5d8caa054adf1d20a3ad3": {
+  "Courses.Intro_To_Ada.Standard_Library.Containers.Show_Set_Init/7664cae8dfb5d8caa054adf1d20a3ad3": {
     "run": "Error while inserting 0 into set\nSet has  5 elements\nElements:\n-  0\n-  10\n-  13\n-  14\n-  20"
   },
-  "Courses.Intro_To_Ada.Standard_Library.Show_Set_Ops/9b92e219045b4f6808fd37a97ce9b061": {
+  "Courses.Intro_To_Ada.Standard_Library.Containers.Show_Set_Ops/9b92e219045b4f6808fd37a97ce9b061": {
     "run": "---- Set #1 ----\nElements:\n-  0\n-  10\n-  13\n\n---- Set #2 ----\nElements:\n-  0\n-  10\n-  14\n\n---- Set #3 ----\nElements:\n-  0\n-  10\n\nS3 is a subset of S1\n\nIntersection(set #1, set #2) has  2 elements\nElements:\n-  0\n-  10\n\nUnion(set #1, set #2) has  4 elements\nElements:\n-  0\n-  10\n-  13\n-  14\n\nDifference(set #1, set #2) has  1 elements\nElements:\n-  13\n\nSymmetric difference(set #1, set #2) has  2 elements\nElements:\n-  13\n-  14"
   },
-  "Courses.Intro_To_Ada.Standard_Library.Show_Simple_Text_File_IO/c16d1f27ac915fa1fcf095ce1fcecb79": {
-    "run": "Hello World #1\nHello World #2\nHello World #3"
-  },
-  "Courses.Intro_To_Ada.Standard_Library.Show_Std_Text_Out/495ab8f3c28dfdb9a91d737a8739296f": {
-    "run": "Hello World #1\nHello World #2"
-  },
-  "Courses.Intro_To_Ada.Standard_Library.Show_String_Stream/72dea15b89a774753bb9638b5c272ed7": {
-    "run": " 1.50000E+00 --- Hi!!\n 2.40000E+00 --- Hello world!\n 6.70000E+00 --- Something longer here..."
-  },
-  "Courses.Intro_To_Ada.Standard_Library.Show_Text_File_Input_Except/eb6e206a2b4eb851301962039c1afa5e": {
-    "run": "File does not exist"
-  },
-  "Courses.Intro_To_Ada.Standard_Library.Show_Text_File_Reset/bb337001974ca12b944bd2d1097cb101": {
-    "run": "Hello World #2"
-  },
-  "Courses.Intro_To_Ada.Standard_Library.Show_Unbounded_String/6596f6af00b62e5d207846f2d1a70a7c": {
-    "run": "String: Hello\nString Length:  5\nString: Hello World\nString Length:  11\nString: Something longer to say here...\nString Length:  31"
-  },
-  "Courses.Intro_To_Ada.Standard_Library.Show_Unbounded_String_Op/5dc3e1e7c2e4dedea70f9720edc7f072": {
-    "run": "String: Hello World\nString: Hello World Hello!"
-  },
-  "Courses.Intro_To_Ada.Standard_Library.Show_Vector_Append/f53b69f062854c4a3608862e63f2d18d": {
+  "Courses.Intro_To_Ada.Standard_Library.Containers.Show_Vector_Append/f53b69f062854c4a3608862e63f2d18d": {
     "run": "Appending some elements to the vector...\nFinished appending.\nPrepending some elementsto the vector...\nFinished prepending.\nVector has  7 elements"
   },
-  "Courses.Intro_To_Ada.Standard_Library.Show_Vector_Cursor_Iteration/dc98f17df977b2d10eaebf3178aed845": {
+  "Courses.Intro_To_Ada.Standard_Library.Containers.Show_Vector_Cursor_Iteration/dc98f17df977b2d10eaebf3178aed845": {
     "run": "Vector elements are:\n- [ 0]  20\n- [ 1]  10\n- [ 2]  0\n- [ 3]  13"
   },
-  "Courses.Intro_To_Ada.Standard_Library.Show_Vector_First_Last_Element/988b9401db7c336632382b807119a1d3": {
+  "Courses.Intro_To_Ada.Standard_Library.Containers.Show_Vector_First_Last_Element/988b9401db7c336632382b807119a1d3": {
     "run": "Vector has  4 elements\nFirst element is  20\nLast element is  13"
   },
-  "Courses.Intro_To_Ada.Standard_Library.Show_Vector_First_Last_Element/f281c47fbbf781ec54bcf6aae3073584": {
+  "Courses.Intro_To_Ada.Standard_Library.Containers.Show_Vector_First_Last_Element/f281c47fbbf781ec54bcf6aae3073584": {
     "run": "First element is now  13\nLast element is now  20"
   },
-  "Courses.Intro_To_Ada.Standard_Library.Show_Vector_Index_Iteration/7b397b80546182d9e5379b197a19c980": {
+  "Courses.Intro_To_Ada.Standard_Library.Containers.Show_Vector_Index_Iteration/7b397b80546182d9e5379b197a19c980": {
     "run": "Vector elements are:\n- [ 0]  20\n- [ 1]  10\n- [ 2]  0\n- [ 3]  13"
   },
-  "Courses.Intro_To_Ada.Standard_Library.Show_Vector_Init/f10481a0e838418cc6ab8ddcb8684998": {
+  "Courses.Intro_To_Ada.Standard_Library.Containers.Show_Vector_Init/f10481a0e838418cc6ab8ddcb8684998": {
     "run": "Vector has  4 elements"
   },
-  "Courses.Intro_To_Ada.Standard_Library.Show_Vector_Insert/c3132b500eef70cbfe8ef13ff5bba552": {
+  "Courses.Intro_To_Ada.Standard_Library.Containers.Show_Vector_Insert/c3132b500eef70cbfe8ef13ff5bba552": {
     "run": "Vector has  3 elements\nVector elements are:\n-  20\n-  10\n-  12\n\nAdding element with value 9\n  (before 10)...\n\nVector has  4 elements\nVector elements are:\n-  20\n-  9\n-  10\n-  12"
   },
-  "Courses.Intro_To_Ada.Standard_Library.Show_Vector_Inst/9a037b5338c4fb0646db7e8eeeb9b65a": {},
-  "Courses.Intro_To_Ada.Standard_Library.Show_Vector_Iteration/7b7968c0602a51bc29f94c535d6fdcd3": {
+  "Courses.Intro_To_Ada.Standard_Library.Containers.Show_Vector_Inst/9a037b5338c4fb0646db7e8eeeb9b65a": {},
+  "Courses.Intro_To_Ada.Standard_Library.Containers.Show_Vector_Iteration/7b7968c0602a51bc29f94c535d6fdcd3": {
     "run": "Vector elements are:\n-  20\n-  10\n-  0\n-  13"
   },
-  "Courses.Intro_To_Ada.Standard_Library.Show_Vector_Ops/03c2e94d9e4ade30e0548fff6e5d2ad1": {
+  "Courses.Intro_To_Ada.Standard_Library.Containers.Show_Vector_Ops/03c2e94d9e4ade30e0548fff6e5d2ad1": {
     "run": "---- V1 ----\n\nVector has  3 elements\nVector elements are:\n-  10\n-  12\n-  18\n---- V2 ----\n\nVector has  3 elements\nVector elements are:\n-  11\n-  13\n-  19\n\n---- V3 ----\n\nVector has  2 elements\nVector elements are:\n-  15\n-  19\n\nConcatenating V1, V2 and V3 into V:\n\nVector has  8 elements\nVector elements are:\n-  10\n-  12\n-  18\n-  11\n-  13\n-  19\n-  15\n-  19\n\nSorting V:\n\nVector has  8 elements\nVector elements are:\n-  10\n-  11\n-  12\n-  13\n-  15\n-  18\n-  19\n-  19\n\nMerging V2 into V1:\n\nVector has  6 elements\nVector elements are:\n-  10\n-  11\n-  12\n-  13\n-  18\n-  19"
   },
-  "Courses.Intro_To_Ada.Standard_Library.Show_Vector_Update/bdb73c5f58831658f117d1b9adc84cc1": {},
+  "Courses.Intro_To_Ada.Standard_Library.Containers.Show_Vector_Update/bdb73c5f58831658f117d1b9adc84cc1": {},
+  "Courses.Intro_To_Ada.Standard_Library.Dates_Times.Display_Benchmarking/4e62b6b7473263766fd0aa15cba1cb62": {
+    "run": "Elapsed time:  5.000795106 seconds"
+  },
+  "Courses.Intro_To_Ada.Standard_Library.Dates_Times.Display_Benchmarking_CPU_Time/f740bdc2886909b14e684cb98adc00c4": {
+    "run": "CPU time:  0.000164999 seconds"
+  },
+  "Courses.Intro_To_Ada.Standard_Library.Dates_Times.Display_Benchmarking_Math/afe8707d9f68522e93589643f07af80f": {
+    "run": "Elapsed time:  1.044211895 seconds\nCPU time:  1.037603410 seconds"
+  },
+  "Courses.Intro_To_Ada.Standard_Library.Dates_Times.Display_Current_Time/0cf1a9f4f7c8261280e250cd8d6e44c5": {
+    "run": "Current time: 2026-11-28 18:04:19"
+  },
+  "Courses.Intro_To_Ada.Standard_Library.Dates_Times.Display_Current_Year/46abfe0bdcddb2edb013b0f4e01eea7a": {
+    "run": "Current year  is:  2026\nCurrent month is:  11\nCurrent day   is:  28"
+  },
+  "Courses.Intro_To_Ada.Standard_Library.Dates_Times.Display_Delay_Next/020ca10d93b31ac4eef23ddca533edca": {
+    "run": "Let's wait  5.000000000 seconds...\nEnough waiting!"
+  },
+  "Courses.Intro_To_Ada.Standard_Library.Dates_Times.Display_Delay_Next_Real_Time/2a798159bdadb570f3c87a69ae64fb18": {
+    "run": "Let's wait  5.000000000 seconds...\nEnough waiting!"
+  },
+  "Courses.Intro_To_Ada.Standard_Library.Dates_Times.Display_Delay_Next_Specific_Time/a8e365dd0b6f8319cf2460d3c81a2f65": {
+    "run": "Let's wait until...\n2018-05-01 15:00:00.00\nEnough waiting!"
+  },
+  "Courses.Intro_To_Ada.Standard_Library.Dates_Times.Display_Delay_Next_Specific_Time/fc7e4aac362e2bc995ab716693a8b106": {
+    "run": "Let's wait until...\n2018-05-01 15:00:00.00\nEnough waiting!"
+  },
+  "Courses.Intro_To_Ada.Standard_Library.Files_Streams.Show_Dir_Float_IO/d8b59ed723b131ba0c083a7b0ec6fdee": {
+    "run": " 1.50000E+00\n 2.40000E+00\n 6.70000E+00"
+  },
+  "Courses.Intro_To_Ada.Standard_Library.Files_Streams.Show_Dir_Float_In_Out_File/632a3a852f7d68721f8ac19c5deda817": {
+    "run": " 1.50000E+00\n 2.40000E+00\n 7.70000E+00"
+  },
+  "Courses.Intro_To_Ada.Standard_Library.Files_Streams.Show_Float_Stream/ca8b0f82ead4a49c66d9c67cd77e3cb0": {
+    "run": " 1.50000E+00\n 2.40000E+00\n 6.70000E+00"
+  },
+  "Courses.Intro_To_Ada.Standard_Library.Files_Streams.Show_Seq_Float_IO/26cdbb4db52c1ade00678e5af0adfc65": {
+    "run": " 1.50000E+00\n 2.40000E+00\n 6.70000E+00"
+  },
+  "Courses.Intro_To_Ada.Standard_Library.Files_Streams.Show_Seq_Rec_IO/b73843a723265d86b81efa29ab3859e3": {
+    "run": "(ok,      1.50000E+00)\n(not ok,  -----------)\n(ok,      6.70000E+00)"
+  },
+  "Courses.Intro_To_Ada.Standard_Library.Files_Streams.Show_Simple_Text_File_IO/c16d1f27ac915fa1fcf095ce1fcecb79": {
+    "run": "Hello World #1\nHello World #2\nHello World #3"
+  },
+  "Courses.Intro_To_Ada.Standard_Library.Files_Streams.Show_Std_Text_Out/495ab8f3c28dfdb9a91d737a8739296f": {
+    "run": "Hello World #1\nHello World #2"
+  },
+  "Courses.Intro_To_Ada.Standard_Library.Files_Streams.Show_String_Stream/72dea15b89a774753bb9638b5c272ed7": {
+    "run": " 1.50000E+00 --- Hi!!\n 2.40000E+00 --- Hello world!\n 6.70000E+00 --- Something longer here..."
+  },
+  "Courses.Intro_To_Ada.Standard_Library.Files_Streams.Show_Text_File_Input_Except/eb6e206a2b4eb851301962039c1afa5e": {
+    "run": "File does not exist"
+  },
+  "Courses.Intro_To_Ada.Standard_Library.Files_Streams.Show_Text_File_Reset/bb337001974ca12b944bd2d1097cb101": {
+    "run": "Hello World #2"
+  },
+  "Courses.Intro_To_Ada.Standard_Library.Numerics.Show_Discrete_Random_Num/a98c57c7fc544c7c3977d48bb319ef9c": {
+    "run": "Some random numbers between  1 and  10:\n 6\n 8\n 2\n 9\n 8\n 5\n 10\n 7\n 6\n 1\n 8\n 1\n 2\n 4\n 9"
+  },
+  "Courses.Intro_To_Ada.Standard_Library.Numerics.Show_Elem_Math/745fbe7fed88b091b0c61d6426762ff6": {
+    "run": "( 2.00000E+00,-1.00000E+00) * ( 3.00000E+00, 4.00000E+00) is ( 1.00000E+01, 5.00000E+00)\n\nPolar form:     3.00000E+00 * e**(i *  1.57080E+00)\nModulus     of (-1.31134E-07, 3.00000E+00) is  3.00000E+00\nArgument    of (-1.31134E-07, 3.00000E+00) is  1.57080E+00\n\nSqrt        of (-1.31134E-07, 3.00000E+00) is ( 1.22474E+00, 1.22474E+00)"
+  },
+  "Courses.Intro_To_Ada.Standard_Library.Numerics.Show_Elem_Math/91f6b593c39d94ef14232908d72db0f1": {
+    "run": "Square root of  2.00000E+00 is  1.41421E+00\nNatural log of  2.71828E+00 is  1.00000E+00\nLog_10      of  1.00000E+06 is  6.00000E+00\nLog_2       of  2.56000E+02 is  8.00000E+00\nCos         of  3.14159E+00 is -1.00000E+00\nArccos      of -1.00000E+00 is  3.14159E+00"
+  },
+  "Courses.Intro_To_Ada.Standard_Library.Numerics.Show_Float_Random_Num/6d68fe3c7103bc0e7202974308634747": {
+    "run": "Some random numbers between  0.00000E+00 and  1.00000E+00:\n 5.61200E-01\n 4.44360E-01\n 5.66069E-01\n 7.18487E-01\n 5.94263E-01\n 8.08313E-01\n 7.87021E-01\n 8.13419E-02\n 2.94731E-01\n 3.37137E-01\n 6.92282E-01\n 5.48090E-01\n 9.58754E-01\n 3.25707E-01\n 2.18747E-01"
+  },
+  "Courses.Intro_To_Ada.Standard_Library.Numerics.Show_Matrix/c30122ce843bace3c70ea2e13700dfb2": {
+    "run": "V1\n    ( 1.00000E+00  3.00000E+00 )\nV2\n    ( 7.50000E+01  1.10000E+01 )\nV1 * V2 =\n     1.08000E+02\nV1 * V2 =\n    ( 7.50000E+01  1.10000E+01 )\n    ( 2.25000E+02  3.30000E+01 )\n\nM1\n    ( 1.00000E+00  5.00000E+00  1.00000E+00 )\n    ( 2.00000E+00  2.00000E+00  1.00000E+00 )\nM2\n    ( 3.10000E+01  1.10000E+01  1.00000E+01 )\n    ( 3.40000E+01  1.60000E+01  1.10000E+01 )\n    ( 3.20000E+01  1.20000E+01  1.00000E+01 )\n    ( 3.10000E+01  1.30000E+01  1.00000E+01 )\nM2 * Transpose(M1) =\n    ( 9.60000E+01  9.40000E+01 )\n    ( 1.25000E+02  1.11000E+02 )\n    ( 1.02000E+02  9.80000E+01 )\n    ( 1.06000E+02  9.80000E+01 )\n\nM3\n    ( 1.00000E+00  2.00000E+00 )\n    ( 2.00000E+00  3.00000E+00 )\nInverse (M3) =\n    (-3.00000E+00  2.00000E+00 )\n    ( 2.00000E+00 -1.00000E+00 )\nabs Inverse (M3) =\n    ( 3.00000E+00  2.00000E+00 )\n    ( 2.00000E+00  1.00000E+00 )\nDeterminant (M3) =\n    -1.00000E+00\nSolve (M3, V1) =\n    ( 3.00000E+00 -1.00000E+00 )\nEigenvalues (M3) =\n    ( 4.23607E+00 -2.36068E-01 )"
+  },
+  "Courses.Intro_To_Ada.Standard_Library.Strings.Show_Adapted_Strings/dc80db40cbb85b2e95b5d9a6bb2cf8ca": {
+    "run": "Original:  'Hello World'\nInsert:    'Hello Beautiful World'\nOverwrite: 'Hello Beautiful'\nDelete:    'Hello'\nInsert    (in-place): 'Hello Beaut'\nOverwrite (in-place): 'Hello Beaut'\nDelete    (in-place): 'Hello      '"
+  },
+  "Courses.Intro_To_Ada.Standard_Library.Strings.Show_Bounded_String/26c8d0337a41ee310e00a199dc43f42c": {
+    "run": "String: Hello\nString Length:  5\nMax.   Length:  15\nString: Hello World\nString Length:  11\nMax.   Length:  15\nString: Something longe\nString Length:  15\nMax.   Length:  15"
+  },
+  "Courses.Intro_To_Ada.Standard_Library.Strings.Show_Bounded_String_Op/faf8a2247f5295c35dc646faf6d7f659": {
+    "run": "String: Hello World\nString: Hello World Hello!"
+  },
+  "Courses.Intro_To_Ada.Standard_Library.Strings.Show_Char_Array/305b9e43784b4b5df9506e667dac5800": {
+    "run": "String: Hello\nString Length:  15"
+  },
+  "Courses.Intro_To_Ada.Standard_Library.Strings.Show_Find_Substring/795fb70dad882dafc818a684de730b71": {
+    "run": "String: Hello World World World\nCount for 'World':  3\nFound instance of 'World' at position:  7\nFound instance of 'World' at position:  13\nFound instance of 'World' at position:  19"
+  },
+  "Courses.Intro_To_Ada.Standard_Library.Strings.Show_Find_Words/1f7e273c237a4aefa43953e59e82c719": {
+    "run": "String: Hello World World World\nString length:  23\nFound word instance at position  1: 'Hello'\nFound word instance at position  7: 'World'\nFound word instance at position  13: 'World'\nFound word instance at position  19: 'World'"
+  },
+  "Courses.Intro_To_Ada.Standard_Library.Strings.Show_Unbounded_String/6596f6af00b62e5d207846f2d1a70a7c": {
+    "run": "String: Hello\nString Length:  5\nString: Hello World\nString Length:  11\nString: Something longer to say here...\nString Length:  31"
+  },
+  "Courses.Intro_To_Ada.Standard_Library.Strings.Show_Unbounded_String_Op/5dc3e1e7c2e4dedea70f9720edc7f072": {
+    "run": "String: Hello World\nString: Hello World Hello!"
+  },
   "Courses.Intro_To_Ada.Strongly_Typed_Language.Custom_Floating_Types/5d61911644fe22b39f94725f3746b159": {
     "run": "T3  requires  32 bits\nT15 requires  64 bits\nT18 requires  128 bits"
   },

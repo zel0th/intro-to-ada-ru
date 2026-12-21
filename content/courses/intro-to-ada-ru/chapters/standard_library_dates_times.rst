@@ -23,7 +23,7 @@
 Пакет :ada:`Ada.Calendar` поддерживает обработку дат и времени. Рассмотрим
 простой пример:
 
-.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Display_Current_Time
+.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Dates_Times.Display_Current_Time
     :class: ada-run-expect-variable-output
 
     with Ada.Text_IO;  use Ada.Text_IO;
@@ -44,7 +44,7 @@
 :ada:`Ada.Calendar.Formatting`. Отдельные компоненты можно получить с помощью
 процедуры :ada:`Split`. Например:
 
-.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Display_Current_Year
+.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Dates_Times.Display_Current_Year
 
     with Ada.Text_IO;  use Ada.Text_IO;
     with Ada.Calendar; use Ada.Calendar;
@@ -80,7 +80,7 @@
 мы видели в главе о задачности, для этого служит оператор :ada:`delay until`.
 Например:
 
-.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Display_Delay_Next_Specific_Time
+.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Dates_Times.Display_Delay_Next_Specific_Time
 
     with Ada.Text_IO;  use Ada.Text_IO;
     with Ada.Calendar; use Ada.Calendar;
@@ -135,7 +135,7 @@
 помощью строки типа :ada:`String`. Для этого вызовем функцию :ada:`Value` из
 пакета :ada:`Ada.Calendar.Formatting`. Вот изменённый код:
 
-.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Display_Delay_Next_Specific_Time
+.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Dates_Times.Display_Delay_Next_Specific_Time
 
     with Ada.Text_IO;  use Ada.Text_IO;
     with Ada.Calendar; use Ada.Calendar;
@@ -171,7 +171,7 @@
 задать и относительно текущего момента. Например, задержим выполнение
 программы на пять секунд:
 
-.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Display_Delay_Next
+.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Dates_Times.Display_Delay_Next
 
     with Ada.Calendar; use Ada.Calendar;
     with Ada.Text_IO;  use Ada.Text_IO;
@@ -210,7 +210,7 @@
 выполнение программы на пять секунд. Изменим этот пример, воспользовавшись
 пакетом :ada:`Ada.Real_Time`:
 
-.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Display_Delay_Next_Real_Time
+.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Dates_Times.Display_Delay_Next_Real_Time
 
     with Ada.Text_IO;   use Ada.Text_IO;
     with Ada.Real_Time; use Ada.Real_Time;
@@ -240,7 +240,7 @@
 производительности. Мы уже использовали этот пакет, когда обсуждали
 задачность. Рассмотрим пример измерения времени выполнения:
 
-.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Display_Benchmarking
+.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Dates_Times.Display_Benchmarking
     :class: ada-run-expect-variable-output
 
     with Ada.Text_IO;   use Ada.Text_IO;
@@ -280,7 +280,7 @@
 служит пакет :ada:`Ada.Execution_Time`. Изменим предыдущий пример, чтобы
 измерить процессорное время:
 
-.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Display_Benchmarking_CPU_Time
+.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Dates_Times.Display_Benchmarking_CPU_Time
     :class: ada-run-expect-variable-output
 
     with Ada.Text_IO;        use Ada.Text_IO;
@@ -320,7 +320,7 @@
 :ada:`Computational_Intensive_App` многократно вычислять в цикле
 математическую функцию. Например:
 
-.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Display_Benchmarking_Math
+.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Dates_Times.Display_Benchmarking_Math
     :class: ada-run-expect-variable-output
 
     with Ada.Text_IO;        use Ada.Text_IO;
