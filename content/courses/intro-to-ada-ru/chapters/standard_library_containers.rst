@@ -25,7 +25,7 @@ Ada, см. в :ref:`приложении B <Intro_Ada_Containers_Table>`.
 
 Следующий пример показывает, как настроить пакет и объявить вектор :ada:`V`.
 
-.. code:: ada compile_button project=Courses.Intro_To_Ada.Standard_Library.Show_Vector_Inst
+.. code:: ada compile_button project=Courses.Intro_To_Ada.Standard_Library.Containers.Show_Vector_Inst
 
     with Ada.Containers.Vectors;
 
@@ -66,7 +66,7 @@ Ada, см. в :ref:`приложении B <Intro_Ada_Containers_Table>`.
 Один из способов инициализации вектора |mdash| конкатенация элементов. Для
 этого мы используем оператор :ada:`&`, как показано в следующем примере.
 
-.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Show_Vector_Init
+.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Containers.Show_Vector_Init
 
     with Ada.Containers; use Ada.Containers;
     with Ada.Containers.Vectors;
@@ -102,7 +102,7 @@ Ada, см. в :ref:`приложении B <Intro_Ada_Containers_Table>`.
 :ada:`Append`. Как следует из названий, эти операции добавляют элементы
 в начало или конец вектора соответственно. Например:
 
-.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Show_Vector_Append
+.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Containers.Show_Vector_Append
 
     with Ada.Containers; use Ada.Containers;
     with Ada.Containers.Vectors;
@@ -160,7 +160,7 @@ Ada, см. в :ref:`приложении B <Intro_Ada_Containers_Table>`.
 Мы получаем доступ к первому и последнему элементам вектора с помощью
 функций :ada:`First_Element` и :ada:`Last_Element`. Например:
 
-.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Show_Vector_First_Last_Element
+.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Containers.Show_Vector_First_Last_Element
 
     with Ada.Containers; use Ada.Containers;
     with Ada.Containers.Vectors;
@@ -206,7 +206,7 @@ Ada, см. в :ref:`приложении B <Intro_Ada_Containers_Table>`.
 Вот как с помощью этих операций поменять местами первый и последний элементы
 вектора.
 
-.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Show_Vector_First_Last_Element
+.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Containers.Show_Vector_First_Last_Element
 
     with Ada.Containers; use Ada.Containers;
     with Ada.Containers.Vectors;
@@ -246,7 +246,7 @@ Ada, см. в :ref:`приложении B <Intro_Ada_Containers_Table>`.
 текущий элемент, так что с ним можно работать непосредственно. Рассмотрим
 пример.
 
-.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Show_Vector_Iteration
+.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Containers.Show_Vector_Iteration
 
     with Ada.Containers.Vectors;
 
@@ -295,7 +295,7 @@ Ada, см. в :ref:`приложении B <Intro_Ada_Containers_Table>`.
 текущему элементу мы обращаемся с помощью индекса, как в массиве, |mdash|
 :ada:`V (I)`.
 
-.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Show_Vector_Index_Iteration
+.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Containers.Show_Vector_Index_Iteration
 
     with Ada.Containers.Vectors;
 
@@ -346,7 +346,7 @@ Ada, см. в :ref:`приложении B <Intro_Ada_Containers_Table>`.
 с помощью операции индексирования, но теперь в скобках указываем курсор
 |mdash| :ada:`V (C)`.
 
-.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Show_Vector_Cursor_Iteration
+.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Containers.Show_Vector_Cursor_Iteration
 
     with Ada.Containers.Vectors;
 
@@ -432,7 +432,7 @@ Ada, см. в :ref:`приложении B <Intro_Ada_Containers_Table>`.
 необходимые действия. При вызове :ada:`Update_Element` передайте курсор и
 ссылку на процедуру обработки, как показано в примере.
 
-.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Show_Vector_Update
+.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Containers.Show_Vector_Update
 
     with Ada.Containers.Vectors;
 
@@ -471,7 +471,7 @@ Ada, см. в :ref:`приложении B <Intro_Ada_Containers_Table>`.
 искомому значению. В качестве альтернативы вы можете использовать
 :ada:`Find`, чтобы получить курсор, ссылающийся на этот элемент. Например:
 
-.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Show_Find_Vector_Element
+.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Containers.Show_Find_Vector_Element
 
     with Ada.Containers.Vectors;
 
@@ -539,7 +539,7 @@ Ada, см. в :ref:`приложении B <Intro_Ada_Containers_Table>`.
 Иногда требуется вставить элемент в определённое место, например перед
 заданным элементом вектора. Для этого служит процедура :ada:`Insert`.
 
-.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Show_Vector_Insert
+.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Containers.Show_Vector_Insert
 
     with Ada.Containers; use Ada.Containers;
     with Ada.Containers.Vectors;
@@ -604,7 +604,7 @@ Ada, см. в :ref:`приложении B <Intro_Ada_Containers_Table>`.
 сможем написать программу, которая ищет определённый элемент и удаляет
 его, если он найден:
 
-.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Show_Remove_Vector_Element
+.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Containers.Show_Remove_Vector_Element
 
     with Ada.Containers.Vectors;
 
@@ -647,7 +647,7 @@ Ada, см. в :ref:`приложении B <Intro_Ada_Containers_Table>`.
 Чтобы удалить все элементы с определённым значением, повторяем поиск и
 удаление в цикле, пока поиск не вернёт недопустимый индекс или курсор.
 
-.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Show_Remove_Vector_Elements
+.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Containers.Show_Remove_Vector_Elements
 
     with Ada.Containers; use Ada.Containers;
     with Ada.Containers.Vectors;
@@ -751,7 +751,7 @@ Ada, см. в :ref:`приложении B <Intro_Ada_Containers_Table>`.
 В следующем примере мы выполняем конкатенацию, сортировку и слияние, работая с
 тремя векторами (:ada:`V1`, :ada:`V2` и :ada:`V3`).
 
-.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Show_Vector_Ops
+.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Containers.Show_Vector_Ops
 
     with Ada.Containers; use Ada.Containers;
     with Ada.Containers.Vectors;
@@ -866,7 +866,7 @@ O(N\ :sup:`2`).
 
 Посмотрим на пример:
 
-.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Show_Set_Init
+.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Containers.Show_Set_Init
 
     with Ada.Containers; use Ada.Containers;
     with Ada.Containers.Ordered_Sets;
@@ -946,7 +946,7 @@ O(N\ :sup:`2`).
 
 Давайте рассмотрим пример, в котором используются эти операции:
 
-.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Show_Set_Element_Ops
+.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Containers.Show_Set_Element_Ops
 
     with Ada.Containers; use Ada.Containers;
     with Ada.Containers.Ordered_Sets;
@@ -1046,7 +1046,7 @@ O(N\ :sup:`2`).
 
 В следующем примере используются эти операторы:
 
-.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Show_Set_Ops
+.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Containers.Show_Set_Ops
 
     with Ada.Containers; use Ada.Containers;
     with Ada.Containers.Ordered_Sets;
@@ -1191,7 +1191,7 @@ O(N\ :sup:`2`).
 
 Посмотрим на пример:
 
-.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Show_Hashed_Map
+.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Containers.Show_Hashed_Map
 
     with Ada.Containers.Indefinite_Hashed_Maps;
     with Ada.Strings.Hash;
@@ -1252,7 +1252,7 @@ O(N\ :sup:`2`).
 
 Давайте посмотрим на пример:
 
-.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Show_Ordered_Map
+.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Containers.Show_Ordered_Map
 
     with Ada.Containers.Indefinite_Ordered_Maps;
 

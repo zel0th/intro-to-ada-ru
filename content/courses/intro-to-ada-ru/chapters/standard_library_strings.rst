@@ -52,7 +52,7 @@
 вхождений подстроки в строку, а :ada:`Index` находит позицию вхождения.
 Рассмотрим пример.
 
-.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Show_Find_Substring
+.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Strings.Show_Find_Substring
 
     with Ada.Strings.Fixed; use Ada.Strings.Fixed;
     with Ada.Text_IO;       use Ada.Text_IO;
@@ -97,7 +97,7 @@
 мы извлечём из строки все слова. Для этого воспользуемся процедурой
 :ada:`Find_Token` и укажем пробел в качестве разделителя.
 
-.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Show_Find_Words
+.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Strings.Show_Find_Words
 
     with Ada.Strings;       use Ada.Strings;
     with Ada.Strings.Fixed; use Ada.Strings.Fixed;
@@ -172,7 +172,7 @@
 |mdash| задать режим усечения. В следующем примере операции :ada:`Insert`,
 :ada:`Overwrite` и :ada:`Delete` используются и как функции, и как процедуры.
 
-.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Show_Adapted_Strings
+.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Strings.Show_Adapted_Strings
 
     with Ada.Strings;       use Ada.Strings;
     with Ada.Strings.Fixed; use Ada.Strings.Fixed;
@@ -269,7 +269,7 @@
 символов. Следующий пример показывает, насколько громоздкой бывает
 инициализация строки фиксированной длины после её объявления.
 
-.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Show_Char_Array
+.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Strings.Show_Char_Array
 
     with Ada.Text_IO;         use Ada.Text_IO;
 
@@ -318,7 +318,7 @@
 длины. Однако ограниченные строки не являются массивами, поэтому их гораздо
 проще инициализировать во время выполнения. Рассмотрим пример.
 
-.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Show_Bounded_String
+.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Strings.Show_Bounded_String
 
     with Ada.Strings;         use Ada.Strings;
     with Ada.Strings.Bounded;
@@ -380,7 +380,7 @@
 помощью :ada:`Append` мы добавляем к ней другую строку, а с помощью оператора
 :ada:`&` выполняем конкатенацию ограниченных строк.
 
-.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Show_Bounded_String_Op
+.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Strings.Show_Bounded_String_Op
 
     with Ada.Strings;         use Ada.Strings;
     with Ada.Strings.Bounded;
@@ -434,7 +434,7 @@
 Инициализация неограниченных строк почти не отличается от инициализации
 ограниченных. Рассмотрим пример.
 
-.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Show_Unbounded_String
+.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Strings.Show_Unbounded_String
 
     with Ada.Text_IO; use Ada.Text_IO;
     with Ada.Strings; use Ada.Strings;
@@ -478,7 +478,7 @@
 Как и для ограниченных строк, можно использовать процедуру :ada:`Append` и
 оператор :ada:`&` для неограниченных строк. Например:
 
-.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Show_Unbounded_String_Op
+.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Strings.Show_Unbounded_String_Op
 
     with Ada.Text_IO; use Ada.Text_IO;
 

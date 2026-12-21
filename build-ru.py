@@ -31,9 +31,12 @@ def examples():
         item = json.loads(path.read_text(encoding='utf-8'))
         key = item['project'] + '/' + item['accumulated_text_hash_short']
         if key in results:
+            expected = EXAMPLES / 'projects' / Path(*item['project'].split('.')) / item['accumulated_text_hash_short']
+            if path.parent != expected or key in sources:
+                raise ValueError('Invalid or duplicate example directory: ' + key)
             sources[key] = path.parent
     if results.keys() != sources.keys():
-        raise ValueError('Example references changed: ' + str(results.keys() - sources.keys()))
+        raise ValueError('Missing example references: ' + str(results.keys() - sources.keys()))
     # Keep only source files. Machine-specific paths from the build cache
     # (block_info.json), logs and links do not belong in a published ZIP.
     with zipfile.ZipFile(ZIP, 'w', zipfile.ZIP_DEFLATED, compresslevel=9) as archive:
@@ -57,6 +60,22 @@ def examples():
     return results
 
 
+def check_latex_references(tex, results):
+    """Check the complete printed project/MD5 pairs, not only their hashes."""
+    pairs = re.findall(
+        r'^Проект: ([^\n]+)\nMD5: ([a-f0-9]{32})\n\\end\{sphinxVerbatim\}',
+        tex, re.M)
+    # The Sphinx/Pygments LaTeX writer escapes underscores in literal blocks.
+    references = Counter(project.replace(r'\PYGZus{}', '_').replace(r'\_', '_') + '/' + md5
+                         for project, md5 in pairs)
+    expected = Counter(results.keys())
+    hashes = re.findall(r'^MD5: ([a-f0-9]{32})\n\\end\{sphinxVerbatim\}', tex, re.M)
+    if references != expected or len(hashes) != len(pairs):
+        raise ValueError('PDF examples differ from ZIP contents: missing=' +
+                         str(list((expected - references).elements())) +
+                         ', unexpected=' + str(list((references - expected).elements())))
+
+
 def build(results):
     run('sphinx-build', '-W', '-n', '-E', '-b', 'latex', '-c', ROOT / 'frontend/sphinx',
         BOOK, LATEX, cwd=ROOT / 'frontend', GEN_LEARN_SITE='yes',
@@ -64,9 +83,7 @@ def build(results):
         HIDDEN_BOOKS=str(ROOT / 'content/hidden.txt'),
         HIDDEN_CONTENTS=str(ROOT / 'content/hidden_contents.txt'))
     tex = (LATEX / 'learnadacorecom.tex').read_text(encoding='utf-8')
-    hashes = re.findall(r'^MD5: ([a-f0-9]{32})\n\\end\{sphinxVerbatim\}', tex, re.M)
-    if Counter(hashes) != Counter(k.rsplit('/', 1)[1] for k in results):
-        raise ValueError('PDF examples differ from ZIP contents')
+    check_latex_references(tex, results)
     for name, label in [('run', 'Результат выполнения'), ('build', 'Вывод при сборке')]:
         if tex.count(r'\textbf{' + label + '}') != sum(name in d for d in results.values()):
             raise ValueError('Incomplete ' + name + ' transcripts')

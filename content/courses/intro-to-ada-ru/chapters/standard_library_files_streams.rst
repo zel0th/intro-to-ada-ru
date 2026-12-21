@@ -43,7 +43,7 @@
 стандартный поток вывода (:ada:`Standard_Output`) или стандартный поток ошибок
 (:ada:`Standard_Error`).
 
-.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Show_Std_Text_Out
+.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Files_Streams.Show_Std_Text_Out
 
     with Ada.Text_IO; use Ada.Text_IO;
 
@@ -66,7 +66,7 @@
 Рассмотрим пример, в котором программа записывает информацию в новый текстовый
 файл, а затем считывает её из того же файла.
 
-.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Show_Simple_Text_File_IO
+.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Files_Streams.Show_Simple_Text_File_IO
 
     with Ada.Text_IO; use Ada.Text_IO;
 
@@ -91,7 +91,7 @@
 процедура :ada:`Reset`. Для файла, открытого в режиме :ada:`Out_File`, она
 стирает всё содержимое. Рассмотрим пример.
 
-.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Show_Text_File_Reset
+.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Files_Streams.Show_Text_File_Reset
 
     with Ada.Text_IO; use Ada.Text_IO;
 
@@ -123,7 +123,7 @@
 следующем примере программа удаляет файл, а затем пытается открыть его для
 чтения.
 
-.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Show_Text_File_Input_Except
+.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Files_Streams.Show_Text_File_Input_Except
 
     with Ada.Text_IO; use Ada.Text_IO;
 
@@ -165,7 +165,7 @@
 В следующем примере мы создаём экземпляр пакета :ada:`Ada.Sequential_IO` для
 чисел с плавающей запятой.
 
-.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Show_Seq_Float_IO
+.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Files_Streams.Show_Seq_Float_IO
 
     with Ada.Text_IO;
     with Ada.Sequential_IO;
@@ -202,7 +202,7 @@
 следующем примере запись содержит логическое значение типа :ada:`Boolean` и
 число с плавающей запятой типа :ada:`Float`.
 
-.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Show_Seq_Rec_IO
+.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Files_Streams.Show_Seq_Rec_IO
 
     with Ada.Text_IO;
     with Ada.Sequential_IO;
@@ -265,7 +265,7 @@
 ввод-вывод, достаточно при настройке пакета заменить :ada:`Ada.Sequential_IO`
 на :ada:`Ada.Direct_IO`. Вот новый исходный код.
 
-.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Show_Dir_Float_IO
+.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Files_Streams.Show_Dir_Float_IO
 
     with Ada.Text_IO;
     with Ada.Direct_IO;
@@ -306,7 +306,7 @@
 :ada:`Set_Index`. Функция :ada:`Index` возвращает текущий индекс. Рассмотрим
 пример.
 
-.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Show_Dir_Float_In_Out_File
+.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Files_Streams.Show_Dir_Float_In_Out_File
 
     with Ada.Text_IO;
     with Ada.Direct_IO;
@@ -371,7 +371,7 @@
 Рассмотрим вариант процедуры :ada:`Show_Dir_Float_IO` из предыдущего раздела,
 в котором прямой ввод-вывод заменён потоковым.
 
-.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Show_Float_Stream
+.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Files_Streams.Show_Float_Stream
 
     with Ada.Text_IO;
 
@@ -423,7 +423,7 @@
 В следующем примере в одном файле хранятся строки разной длины и числа с
 плавающей запятой.
 
-.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Show_String_Stream
+.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Files_Streams.Show_String_Stream
 
     with Ada.Text_IO;
 

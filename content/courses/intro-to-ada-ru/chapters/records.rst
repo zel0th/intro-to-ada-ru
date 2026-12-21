@@ -161,7 +161,7 @@
 
 Давайте рассмотрим полный пример:
 
-.. code:: ada run_button project=Courses.Intro_To_Ada.Arrays.Record_Component_Renaming
+.. code:: ada run_button project=Courses.Intro_To_Ada.Records.Record_Component_Renaming
 
     package Dates is
 

@@ -14,7 +14,7 @@
 с плавающей запятой. К ним относятся квадратный корень, логарифм и
 тригонометрические функции, например синус и косинус.
 
-.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Show_Elem_Math
+.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Numerics.Show_Elem_Math
 
     with Ada.Text_IO;  use Ada.Text_IO;
     with Ada.Numerics; use Ada.Numerics;
@@ -89,7 +89,7 @@
 случайных чисел с диапазоном от 0,0 до 1,0. Чтобы использовать его, объявите
 генератор :ada:`G`, который вы затем передадите в :ada:`Random`. Например:
 
-.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Show_Float_Random_Num
+.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Numerics.Show_Float_Random_Num
     :class: ada-run-expect-variable-output
 
     with Ada.Text_IO;  use Ada.Text_IO;
@@ -122,7 +122,7 @@
 диапазон значений. Следующая программа выводит случайные целые числа
 от 1 до 10.
 
-.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Show_Discrete_Random_Num
+.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Numerics.Show_Discrete_Random_Num
     :class: ada-run-expect-variable-output
 
     with Ada.Text_IO;  use Ada.Text_IO;
@@ -169,7 +169,7 @@
 В следующем примере мы объявляем переменные типа :ada:`Complex` и
 инициализируем их с помощью агрегатов.
 
-.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Show_Elem_Math
+.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Numerics.Show_Elem_Math
 
     with Ada.Text_IO;  use Ada.Text_IO;
     with Ada.Numerics; use Ada.Numerics;
@@ -284,7 +284,7 @@
 В следующем примере используются некоторые операции из пакета
 :ada:`Ada.Numerics.Real_Arrays`:
 
-.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Show_Matrix
+.. code:: ada run_button project=Courses.Intro_To_Ada.Standard_Library.Numerics.Show_Matrix
 
     with Ada.Text_IO;  use Ada.Text_IO;
 
